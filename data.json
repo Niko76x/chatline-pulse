@@ -6,7 +6,7 @@
     "campaign": "120274644271350555",
     "adset": "120275421779190555"
   },
-  "snapshot_id": "2026-12-25T16:30:00.000Z",
+  "snapshot_id": "2026-12-25T21:30:00.000Z",
   "collected_at": "2026-12-24T21:40:36.210Z",
   "sources": {
     "meta": {
@@ -295,7 +295,7 @@
         }
       ],
       "status": "error",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "error": "META_LOGIN_REQUIRED",
       "complete_test_window": true
     },
@@ -371,7 +371,7 @@
     "analytics": {
       "status": "error",
       "observed_at": "2026-11-24T19:00:52.550Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "error": "ANALYTICS_PARTIAL_FAILURE",
       "sites": [
         {
@@ -380,7 +380,7 @@
           "source_code": "vercel_project_production",
           "status": "error",
           "observed_at": "2026-11-24T19:00:52.550Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "error": "ANALYTICS_PERMISSION_REQUIRED",
           "timezone": "UTC",
           "period": {
@@ -546,7 +546,7 @@
           "source_code": "vercel_project_production",
           "status": "error",
           "observed_at": "2026-11-24T19:00:52.550Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "error": "ANALYTICS_PERMISSION_REQUIRED",
           "timezone": "UTC",
           "period": {
@@ -809,7 +809,7 @@
       "collection_started_at": "2026-10-26T02:30:39Z",
       "status": "error",
       "observed_at": "2026-11-24T19:00:52.550Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "period": {
         "from": "2026-10-26",
         "to": "2026-11-24"
@@ -821,7 +821,7 @@
       "source_code": "meta_ad_destination_checks",
       "status": "error",
       "observed_at": "2026-12-24T21:40:36.210Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "complete": false,
       "checked_count": 0,
       "request_count": 13,
@@ -832,7 +832,7 @@
           "code": "PIL-PA-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -897,7 +897,7 @@
           "code": "PIL-PA-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -929,7 +929,7 @@
           "code": "PIL-PA-03",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -961,7 +961,7 @@
           "code": "PIL-PA-04",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1026,7 +1026,7 @@
           "code": "PIL-PR-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1058,7 +1058,7 @@
           "code": "PIL-PR-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1090,7 +1090,7 @@
           "code": "PIL-PR-03",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1122,7 +1122,7 @@
           "code": "PIL-PR-04",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1154,7 +1154,7 @@
           "code": "PIL-SA-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1186,7 +1186,7 @@
           "code": "PIL-SA-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1251,7 +1251,7 @@
           "code": "PIL-SA-03",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1283,7 +1283,7 @@
           "code": "PIL-SA-04",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1315,7 +1315,7 @@
           "code": "PIL-VID-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1729,7 +1729,7 @@
         }
       ],
       "status": "error",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "error": "META_READ_FAILED",
       "complete_test_window": false
     },
@@ -1778,7 +1778,7 @@
         }
       ],
       "status": "error",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "error": "META_LOGIN_REQUIRED",
       "complete_test_window": false
     },
@@ -1839,7 +1839,7 @@
         }
       ],
       "status": "error",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "error": "META_LOGIN_REQUIRED",
       "complete_test_window": false
     },
@@ -1851,7 +1851,7 @@
       "collection_started_at": "2026-10-26T02:30:39Z",
       "status": "error",
       "observed_at": "2026-11-24T19:00:52.550Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "period": {
         "from": "2026-10-27",
         "to": "2026-11-24"
@@ -1867,7 +1867,7 @@
       "collection_started_at": "2026-10-26T02:30:39Z",
       "status": "error",
       "observed_at": "2026-11-24T19:00:52.550Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "period": {
         "from": "2026-10-27",
         "to": "2026-11-24"
@@ -1883,7 +1883,7 @@
       "collection_started_at": "2026-10-26T02:30:39Z",
       "status": "error",
       "observed_at": "2026-11-24T19:00:52.550Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "period": {
         "from": "2026-10-27",
         "to": "2026-11-24"
@@ -1895,7 +1895,7 @@
       "source_code": "meta_ad_destination_checks",
       "status": "error",
       "observed_at": "2026-12-24T21:40:36.210Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "complete": false,
       "checked_count": 0,
       "request_count": 5,
@@ -1906,7 +1906,7 @@
           "code": "PIL-PA-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -1971,7 +1971,7 @@
           "code": "PIL-PA-04",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2036,7 +2036,7 @@
           "code": "PIL-LM-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2101,7 +2101,7 @@
           "code": "PIL-SA-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2166,7 +2166,7 @@
           "code": "PIL-VID-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2232,7 +2232,7 @@
       "source_code": "meta_ad_destination_checks",
       "status": "error",
       "observed_at": "2026-12-24T21:40:36.210Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "complete": false,
       "checked_count": 0,
       "request_count": 3,
@@ -2243,7 +2243,7 @@
           "code": "VID-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2308,7 +2308,7 @@
           "code": "VID-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2373,7 +2373,7 @@
           "code": "VID-03",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2439,7 +2439,7 @@
       "source_code": "meta_ad_destination_checks",
       "status": "error",
       "observed_at": "2026-12-24T21:40:36.210Z",
-      "attempted_at": "2026-12-25T16:39:07.364Z",
+      "attempted_at": "2026-12-25T21:39:17.048Z",
       "complete": false,
       "checked_count": 0,
       "request_count": 3,
@@ -2450,7 +2450,7 @@
           "code": "VID-01",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2515,7 +2515,7 @@
           "code": "VID-02",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
@@ -2580,7 +2580,7 @@
           "code": "VID-03",
           "status": "read_error",
           "checked_at": "2026-12-24T21:40:36.210Z",
-          "attempted_at": "2026-12-25T16:39:07.364Z",
+          "attempted_at": "2026-12-25T21:39:17.048Z",
           "checks": {
             "scope_validated": true,
             "destination_present": true,
